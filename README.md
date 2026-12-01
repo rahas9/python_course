@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python Course
 
 A beginner-friendly, hands-on Python course. It's aimed at people writing their very first
@@ -57,3 +58,6 @@ theory → demo → practice structure.
   in `solution_notebooks/`.
 - Refer to `notebooks/` if you want to see the fully worked version alongside the task
   descriptions.
+=======
+# python_course
+>>>>>>> 7ba347faa1c50edeb202a6189a88b0ca6d048e49
